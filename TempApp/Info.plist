@@ -2,8 +2,45 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>MockApp</key>
+	<true/>
+	<key>CFBundleIdentifier</key>
+	<string></string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
+		<key>LSApplicationQueriesSchemes</key>
+		<array>
+			<string>anydesk</string>
+			<string>tvcontrol1</string>
+			<string>bjn</string>
+			<string>dopamineapp</string>
+			<string>GoToMyPC</string>
+			<string>zohoassist</string>
+			<string>apple-magnifier</string>
+			<string>gotoassist</string>
+			<string>splashtoppersonal</string>
+			<string>vnc</string>
+			<string>chromedesktop</string>
+			<string>airdroidcast</string>
+			<string>airdroidremotesupport</string>
+			<string>airdroidremoteaccess</string>
+			<string>airdroidbusiness</string>
+			<string>spacedesk</string>
+			<string>kdeconnect</string>
+			<string>sunloginControlClient</string>
+			<string>ericom</string>
+			<string>mrdp</string>
+			<string>mochavnc</string>
+			<string>ur</string>
+			<string>fullcontrol</string>
+			<string>screens</string>
+			<string>fb259681202171232</string>
+			<string>voipCall</string>
+			<string>fb2420416657975911</string>
+			<string>cydia</string>
+			<string>installer</string>
+			<string>zebra</string>
+		</array>
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>
 		<key>UISceneConfigurations</key>

@@ -1,0 +1,11 @@
+framework module AppProtecttXC {
+  umbrella header "AppProtecttXC.h"
+  export *
+
+  module * { export * }
+}
+
+module AppProtecttXC.Swift {
+  header "AppProtecttXC-Swift.h"
+  requires objc
+}
